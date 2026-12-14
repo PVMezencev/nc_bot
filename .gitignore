@@ -7,5 +7,6 @@ data/
 .env
 config*.py
 botsecrets.py
+fetch_mail.log
 
 tmp/

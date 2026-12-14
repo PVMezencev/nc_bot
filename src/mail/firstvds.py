@@ -121,10 +121,8 @@ class FirstVdsHandler:
                     domain_count = len(server_info.domain_names)
                     lines.append(f"\n• `{server}` ({domain_count} сервисов):")
                     # Показать первые 10 доменов
-                    for d in server_info.domain_names[:10]:
+                    for d in server_info.domain_names:
                         lines.append(f"  - {d}")
-                    if domain_count > 10:
-                        lines.append(f"  - ... и ещё {domain_count - 10}")
                 else:
                     lines.append(f"\n• `{server}` (не найден в Flagman)")
         else:
